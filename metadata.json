@@ -1,0 +1,6 @@
+{
+  "name": "Full Stack Social Media Platform",
+  "description": "A premium, production-ready full stack social media platform uniting the best features of Facebook, Instagram, X (Twitter), and LinkedIn with a stunning high-contrast modern workspace visual design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
